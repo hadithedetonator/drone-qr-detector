@@ -1,0 +1,133 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Environment Variables
+
+.env
+.env.local
+.env.*
+
+# IDE
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+logs/
+*.log
+
+# Pytest
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type Checkers
+
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Build Artifacts
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# OpenCV / Video Files
+
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Images
+
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+
+# Model Files
+
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+
+# YOLO Outputs
+
+runs/
+predictions/
+outputs/
+
+# Cache
+
+.cache/
+
+# Temporary Files
+
+tmp/
+temp/
+
+# Docker
+
+.docker/
+
+# FastAPI
+
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime Files
+
+*.pid
+
+# Coverage Reports
+
+coverage.xml
+
+# Secrets
+
+secrets/
+credentials.json
+service-account.json
+
+# Mac
+
+.AppleDouble
+.LSOverride
+
+# Linux
+
+*~
+
+# Windows
+
+ehthumbs.db
+Desktop.ini
